@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="downloads">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/ik-llama.cpp/downloads/ik_llama-main-b5849-7718388-bin-win-cuda-12.8-x64-avx512.zip!/" />
+      <root url="jar://$PROJECT_DIR$/dist/ik-llama.cpp/downloads/ik_llama-cudart-main-b5849-7718388-bin-win-cuda-12.8-x64-avx512.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

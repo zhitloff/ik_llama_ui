@@ -1,0 +1,23 @@
+[package]
+name = "ik-llama-ui"
+version = "0.1.10"
+edition = "2024"
+description = "A simple native GUI for launching and managing ik_llama.cpp (llama-server), built entirely in Rust with Rune"
+license = "MIT"
+
+[dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "3e3d6b32e1c2fa48f766f497515ac61e8abeb7fa", features = ["native-file-dialog"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = "2.12"
+urlencoding = "2"
+dirs = "6"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+[profile.dev]
+debug = 1
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+strip = true
